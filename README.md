@@ -9,6 +9,12 @@ treatment and control outcome distributions differ only by a location
 shift. The method does not estimate densities, sparsity functions, or
 score functions.
 
+This package implements the methods developed in:
+
+> Haokun Lu and Xiaojun Song (2026), “Tuning-Free Tests for Treatment
+> Effect Heterogeneity via Expectile Processes,”
+> [arXiv:2610.25986](https://arxiv.org/abs/2610.25986).
+
 ## Installation
 
 The development version can be installed directly from GitHub:

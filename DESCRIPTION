@@ -12,6 +12,9 @@ Description: Implements tuning-free two-sample tests of whether treatment and
     use centered expectile processes, Mammen multiplier calibration, optional
     pointwise studentization, and optional fixed-basis covariate adjustment.
     Kolmogorov--Smirnov and Cramer--von Mises statistics are computed jointly.
+    The methodology is developed in Lu and Song (2026), "Tuning-Free Tests for
+    Treatment Effect Heterogeneity via Expectile Processes"
+    <https://arxiv.org/abs/2610.25986> (arXiv:2610.25986).
 License: MIT + file LICENSE
 URL: https://github.com/HaokunLU722/embt
 BugReports: https://github.com/HaokunLU722/embt/issues

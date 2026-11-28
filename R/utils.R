@@ -72,7 +72,7 @@
     weights[2L:(length(weights) - 1L)] <-
       (delta[-length(delta)] + delta[-1L]) / 2
   }
-  weights / diff(range(tau_grid))
+  weights
 }
 
 .embt_process_statistics <- function(process, tau_grid) {
